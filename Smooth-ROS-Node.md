@@ -1,13 +1,15 @@
 # Smooth #
 
 ### To run ### 
-Run `rosrun smooth smooth.py [channel] [nu]`
+Run `rosrun smooth smooth.py [channel] [f/i] [nu]`
 
 where [channel] is the channel you want to smooth,
+[f/i] represents whether the given channel takes in Floats or Ints,
 and [nu] is coefficient of smoothing (optional, default 0.1).
 
 ### Subscribed Topics ###
-`/[channel]`, `Float64`
+`/[channel]`, `Float64` **or**
+`/[channel]`, `Int64`
 
 ### Pulished Topics ###
 Publishes to: `/smooth_[channel]`, `Float64`
