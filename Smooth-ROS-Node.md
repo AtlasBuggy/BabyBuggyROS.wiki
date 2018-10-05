@@ -9,6 +9,7 @@ and [nu] is coefficient of smoothing (optional, default 0.1).
 
 ### Subscribed Topics ###
 `/[channel]`, `Float64` **or**
+
 `/[channel]`, `Int64`
 
 ### Pulished Topics ###
