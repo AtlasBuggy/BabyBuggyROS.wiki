@@ -16,8 +16,9 @@ Run `rosrun wheel_vel calc_vel.py`
 ### Details ###
 This node takes in the left and right encoders (encoder1 and encoder2), calculates the velocities using a first order filter (same as the smoothing node). These velocities are published to `/wheel_vel` and `/ang_vel` with the following equation:
 
-> wheel_vel = (right_vel + left_vel) / 2
-
-> ang_vel = (right_vel - left_vel) / wheel_dist
+```
+wheel_vel = (right_vel + left_vel) / 2
+ang_vel = (right_vel - left_vel) / wheel_dist
+```
 
 Note that wheel_dist is the distance between the left and right encoders.
