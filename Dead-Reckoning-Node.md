@@ -15,10 +15,12 @@ Run `rosrun dead_reckoning dead_reckoning.py`
 This node takes in the wheel velocity and orientation from IMU to calculate a state estimate with the following dead reckoning algorithm:
 
 ```
-test
-sdk
-fnsfa
-sdaf
+x = 0
+y = 0
+th = 0
+
+loop:
+   25
 ```
 
 > wheel_vel = (right_vel + left_vel) / 2
