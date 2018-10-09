@@ -20,11 +20,8 @@ y = 0
 th = 0
 
 loop:
-   25
+   th <- /BNO055
+   v <- /wheel_vel
+   x = x + v*cos(th)*dt
+   y = y + v*sin(th)*dt
 ```
-
-> wheel_vel = (right_vel + left_vel) / 2
-
-> ang_vel = (right_vel - left_vel) / wheel_dist
-
-Note that wheel_dist is the distance between the left and right encoders.
