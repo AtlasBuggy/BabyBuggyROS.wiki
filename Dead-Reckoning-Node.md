@@ -4,12 +4,16 @@
 Run `rosrun dead_reckoning dead_reckoning.py`
 
 ### Subscribed Topics ###
-`/wheel_vel`, `Float64`
+`/encoder1_raw`, `Int64`
+
+`/encoder2_raw`, `Int64`
 
 `/BNO055`, `Imu`
 
 ### Published Topics ###
-`/dead_reckon_odom`, `Pose`
+`/odom`, `Odometry`
+
+`/tf`, `TransformStamped`
 
 ### Details ###
 This node takes in the wheel velocity and orientation from IMU to calculate a state estimate with the following dead reckoning algorithm:
@@ -19,9 +23,16 @@ x = 0
 y = 0
 th = 0
 
+r_prev = 0
+l_prev = 0
+
 loop:
    th <- /BNO055
-   v <- /wheel_vel
-   x = x + v*cos(th)*dt
-   y = y + v*sin(th)*dt
+   r_cur <- /encoder1_raw
+   l_cur <- /encoder2_raw
+
+   avg_diff = ((r_cur - r_prev) + (l_cur - l_prev))/2.0
+
+   x += cos(th)*avg_diff*TICKS_TO_M
+   y += sin(th)*avg_diff*TICKS_TO_M
 ```
