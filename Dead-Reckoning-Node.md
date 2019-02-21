@@ -16,7 +16,7 @@ Run `rosrun dead_reckoning dead_reckoning.py`
 `/tf`, `TransformStamped`
 
 ### Details ###
-This node takes in the wheel velocity and orientation from IMU to calculate a state estimate with the following dead reckoning algorithm:
+This node takes in the wheel velocity and orientation from IMU to calculate a state estimate with the following simplified dead reckoning algorithm:
 
 ```
 x = 0
@@ -37,3 +37,5 @@ loop:
    x += cos(th) * f_dist
    y += sin(th) * f_dist
 ```
+
+Note that the actual file uses a rotation matrix to rotate f_dist to update the position in x, y, and z dimensions. 
