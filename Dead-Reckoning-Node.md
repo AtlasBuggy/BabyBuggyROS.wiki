@@ -32,7 +32,8 @@ loop:
    l_cur <- /encoder2_raw
 
    avg_diff = ((r_cur - r_prev) + (l_cur - l_prev))/2.0
+   f_dist = avg_diff * TICKS_TO_M
 
-   x += cos(th)*avg_diff*TICKS_TO_M
-   y += sin(th)*avg_diff*TICKS_TO_M
+   x += cos(th) * f_dist
+   y += sin(th) * f_dist
 ```
