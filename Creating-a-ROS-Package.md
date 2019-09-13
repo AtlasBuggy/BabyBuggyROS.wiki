@@ -1,4 +1,4 @@
-Welcome to the DuneBuggyROS wiki!
+Welcome to the BabyBuggyROS wiki!
 
 This codebase will store all the ROS code for the DuneBuggy.
 Here are the steps to add a ROS package to the codebase:
