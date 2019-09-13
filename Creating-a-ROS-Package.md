@@ -1,6 +1,6 @@
 Welcome to the BabyBuggyROS wiki!
 
-This codebase will store all the ROS code for the DuneBuggy.
+This codebase will store all the ROS code for the BabyBuggy.
 Here are the steps to add a ROS package to the codebase:
 1. Create a branch, where the name of the branch should be the name of the your package. Your code may be modified as you wish in the branch.
 2. When the package is well-formed and at a usable level, create a Wiki article for it, following the format of [this wiki article](https://github.com/AtlasBuggy/BabyBuggyROS/wiki/Smooth-ROS-Node). Make sure information is clear and concise for people who may want to use your package.
